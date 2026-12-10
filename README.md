@@ -51,8 +51,6 @@ The checked results were 21/40 for rules and 28/40 for the model. The model answ
 ## Scope and privacy
 Local student prototype, not deployed on sanles.mk. No orders, payments, cart writes, Meta integration or image analysis. Contact opens a contact option; it does not send chat history. Conversation state stays in the open browser tab. No customer dataset is included. Do not enter personal order details. A production installation needs the website company's cooperation and a production hosting/security setup; the included Python server is for local demonstration.
 
-## Provenance
-This simplified version reorganises the existing Sanles project with ChatGPT assistance. A small GitHub FAQ example was reviewed for structure (https://github.com/sohaibbuilds/FAQ-Chatbot); no source code was copied from it. Keep an honest AI-use and personal-contribution declaration for the course.
 
 ## Verification limits
 Training and held-out comparison ran successfully in the development environment. Automated HTTP and workflow checks are supplied separately. The visual interface still needs a browser check on your Mac before presenting.
