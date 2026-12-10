@@ -1,0 +1,9 @@
+# keep local files off github
+.venv/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.env.*
+!.env.example

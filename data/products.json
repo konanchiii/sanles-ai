@@ -1,0 +1,90 @@
+[
+  {
+    "id": "P01",
+    "name": "Плакар Макси 140 Бел",
+    "category": "wardrobe",
+    "colour": "white",
+    "price_mkd": 7875,
+    "external_width_cm": 140,
+    "mattress_cm": null,
+    "source_url": "https://sanles.mk/produkt/plakar-maksi-140-bel/",
+    "checked_on": "2026-11-19"
+  },
+  {
+    "id": "P02",
+    "name": "Плакар Макси 90 Бел",
+    "category": "wardrobe",
+    "colour": "white",
+    "price_mkd": 5775,
+    "external_width_cm": 90,
+    "mattress_cm": null,
+    "source_url": "https://sanles.mk/produkt/plakar-maksi-90-bel/",
+    "checked_on": "2026-11-19"
+  },
+  {
+    "id": "P03",
+    "name": "Плакар Еда 240 – Бел",
+    "category": "wardrobe",
+    "colour": "white",
+    "price_mkd": 16200,
+    "external_width_cm": 240,
+    "mattress_cm": null,
+    "source_url": "https://sanles.mk/produkt/plakaredabel240/",
+    "checked_on": "2026-11-19"
+  },
+  {
+    "id": "P04",
+    "name": "Џил Артисан",
+    "category": "bed",
+    "colour": "artisan",
+    "price_mkd": 8000,
+    "external_width_cm": 93.8,
+    "mattress_cm": "90 × 200",
+    "source_url": "https://sanles.mk/produkt/krevet-dzil-artisan/",
+    "checked_on": "2026-11-19"
+  },
+  {
+    "id": "P05",
+    "name": "Макси 140 Артисан",
+    "category": "bed",
+    "colour": "artisan",
+    "price_mkd": 13825,
+    "external_width_cm": null,
+    "mattress_cm": "140 × 200",
+    "source_url": "https://sanles.mk/produkt/maksi-140-artisan/",
+    "checked_on": "2026-11-19"
+  },
+  {
+    "id": "P06",
+    "name": "Комода Берген Бела",
+    "category": "dresser",
+    "colour": "artisan-white",
+    "price_mkd": 5990,
+    "external_width_cm": null,
+    "mattress_cm": null,
+    "source_url": "https://sanles.mk/produkt/komoda-bergen/",
+    "checked_on": "2026-11-19"
+  },
+  {
+    "id": "P07",
+    "name": "Комода Маја 1В 4Ф – Артисан",
+    "category": "dresser",
+    "colour": "artisan",
+    "price_mkd": 4900,
+    "external_width_cm": 120,
+    "mattress_cm": null,
+    "source_url": "https://sanles.mk/produkt/art-maja-1v4f/",
+    "checked_on": "2026-11-19"
+  },
+  {
+    "id": "P08",
+    "name": "Клуб маса Сфера Артисан Бела",
+    "category": "table",
+    "colour": null,
+    "price_mkd": 1999,
+    "external_width_cm": null,
+    "mattress_cm": null,
+    "source_url": "https://sanles.mk/produkt/klub-masa-sfera-antbela/",
+    "checked_on": "2026-11-19"
+  }
+]

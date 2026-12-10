@@ -1,0 +1,122 @@
+{
+  "created_utc": "2026-12-10T00:21:00.634472+00:00",
+  "python": "3.14.6",
+  "sklearn": "1.8.0",
+  "data_sha256": "0d5d383473797b3486aa325fb87a110597ed86555791079dacd35671ed8a1cb0",
+  "data_origin": "Synthetic, AI-assisted examples. No customer messages or personal data.",
+  "splits": {
+    "train": 120,
+    "validation": 26,
+    "test": 40
+  },
+  "training_per_topic": {
+    "FAQ01": 12,
+    "FAQ02": 12,
+    "FAQ03": 12,
+    "FAQ04": 12,
+    "FAQ05": 12,
+    "FAQ06": 12,
+    "FAQ07": 12,
+    "FAQ08": 12,
+    "FAQ09": 12,
+    "FAQ10": 12
+  },
+  "features": "TF-IDF char_wb 3-5, sublinear_tf=True",
+  "classifier": "LogisticRegression C=8, max_iter=1000, random_state=42",
+  "threshold": 0.35,
+  "margin": 0.1,
+  "validation_correct": 22,
+  "validation_total": 26,
+  "trials": [
+    {
+      "threshold": 0.25,
+      "margin": 0.05,
+      "correct": 22,
+      "false_answers_on_unknown": 3
+    },
+    {
+      "threshold": 0.25,
+      "margin": 0.1,
+      "correct": 22,
+      "false_answers_on_unknown": 3
+    },
+    {
+      "threshold": 0.25,
+      "margin": 0.2,
+      "correct": 21,
+      "false_answers_on_unknown": 3
+    },
+    {
+      "threshold": 0.35,
+      "margin": 0.05,
+      "correct": 22,
+      "false_answers_on_unknown": 3
+    },
+    {
+      "threshold": 0.35,
+      "margin": 0.1,
+      "correct": 22,
+      "false_answers_on_unknown": 3
+    },
+    {
+      "threshold": 0.35,
+      "margin": 0.2,
+      "correct": 21,
+      "false_answers_on_unknown": 3
+    },
+    {
+      "threshold": 0.45,
+      "margin": 0.05,
+      "correct": 20,
+      "false_answers_on_unknown": 2
+    },
+    {
+      "threshold": 0.45,
+      "margin": 0.1,
+      "correct": 20,
+      "false_answers_on_unknown": 2
+    },
+    {
+      "threshold": 0.45,
+      "margin": 0.2,
+      "correct": 20,
+      "false_answers_on_unknown": 2
+    },
+    {
+      "threshold": 0.55,
+      "margin": 0.05,
+      "correct": 18,
+      "false_answers_on_unknown": 2
+    },
+    {
+      "threshold": 0.55,
+      "margin": 0.1,
+      "correct": 18,
+      "false_answers_on_unknown": 2
+    },
+    {
+      "threshold": 0.55,
+      "margin": 0.2,
+      "correct": 18,
+      "false_answers_on_unknown": 2
+    },
+    {
+      "threshold": 0.65,
+      "margin": 0.05,
+      "correct": 17,
+      "false_answers_on_unknown": 1
+    },
+    {
+      "threshold": 0.65,
+      "margin": 0.1,
+      "correct": 17,
+      "false_answers_on_unknown": 1
+    },
+    {
+      "threshold": 0.65,
+      "margin": 0.2,
+      "correct": 17,
+      "false_answers_on_unknown": 1
+    }
+  ]
+}

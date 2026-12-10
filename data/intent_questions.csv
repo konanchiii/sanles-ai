@@ -1,0 +1,187 @@
+split,label,text
+train,FAQ01,Кои податоци треба да ги испратам за нарачка?
+train,FAQ01,Што ви треба за да нарачам?
+train,FAQ01,Како да нарачам преку порака?
+train,FAQ01,Кои информации се потребни за нарачување?
+train,FAQ02,Каде доставувате?
+train,FAQ02,Дали доставувате низ Македонија?
+train,FAQ02,Во кои градови имате достава?
+train,FAQ02,Доставувате ли во Тетово?
+train,FAQ03,Колку чини доставата?
+train,FAQ03,Дали е бесплатна доставата?
+train,FAQ03,Се плаќа ли за достава?
+train,FAQ03,Која е цената за испорака?
+train,FAQ04,Како можам да платам?
+train,FAQ04,Кои начини на плаќање ги прифаќате?
+train,FAQ04,Може ли во готовина при достава?
+train,FAQ04,Може ли со картичка во салон?
+train,FAQ05,Колку време се чека за достава?
+train,FAQ05,Кога ќе пристигне мебелот?
+train,FAQ05,Кој е рокот за испорака?
+train,FAQ05,Колку трае доставата?
+train,FAQ06,Како е спакуван мебелот?
+train,FAQ06,Дали доаѓа во пакување?
+train,FAQ06,Има ли упатство и оков?
+train,FAQ06,Како пристигнува производот?
+train,FAQ07,Можам ли сам да го склопам мебелот?
+train,FAQ07,Може ли самостојна монтажа?
+train,FAQ07,Дали можам сам да го монтирам?
+train,FAQ07,Има ли инструкции за сам да го склопам?
+train,FAQ08,Дали нудите монтажа?
+train,FAQ08,Колку чини вашата монтажа?
+train,FAQ08,Може ли вие да го склопите?
+train,FAQ08,Дали монтажата е вклучена во цената?
+train,FAQ09,Може ли друга боја за тапациран кревет?
+train,FAQ09,Дали бојата ја менува цената на тапацираниот кревет?
+train,FAQ09,Креветот може ли во друга боја?
+train,FAQ09,Може ли да изберам боја на тапацираниот кревет?
+train,FAQ10,Дали душекот е вклучен во цената на креветот?
+train,FAQ10,Се купува ли душекот посебно?
+train,FAQ10,Креветот доаѓа ли со душек?
+train,FAQ10,Дали цената е со душек?
+train,FAQ01,Сакам да порачам мебел преку интернет
+train,FAQ01,Каде да ги оставам податоците за купување
+train,FAQ01,Што да напишам во пораката за купување
+train,FAQ01,Каква адреса ви треба за нарачката
+train,FAQ01,Дали треба име и телефон за порачување
+train,FAQ01,Кој е процесот за нарачување мебел
+train,FAQ01,sakam da naracam preku veb stranata
+train,FAQ01,kako se pravi poracka kaj vas
+train,FAQ02,Носите ли мебел во Битола
+train,FAQ02,Дали вашиот транспорт стигнува во Охрид
+train,FAQ02,Кои места ги покривате со транспорт
+train,FAQ02,Испорачувате ли до Куманово
+train,FAQ02,Живеам во Штип дали носите дотаму
+train,FAQ02,До кои населени места носите мебел
+train,FAQ02,nosite li vo strumica
+train,FAQ02,dostavuvate li nadvor od skopje
+train,FAQ03,Се доплаќа ли транспортот
+train,FAQ03,Колкав е трошокот за превоз
+train,FAQ03,Колку пари треба за транспорт на мебел
+train,FAQ03,Транспортот е бесплатен или се наплаќа
+train,FAQ03,Дали превозот влегува во цената
+train,FAQ03,Колку ќе ме чини носењето до дома
+train,FAQ03,kolku se doplakja za transport
+train,FAQ03,dali prevozot e besplaten
+train,FAQ04,Прифаќате ли плаќање со банкарска картичка
+train,FAQ04,Може да платам кога ќе го донесете
+train,FAQ04,Дали парите ги давам на доставувачот
+train,FAQ04,Како се врши наплатата во продавницата
+train,FAQ04,Дали може плаќање преку веб страницата
+train,FAQ04,Кеш или картичка за купувањето
+train,FAQ04,moze li da platam kesh
+train,FAQ04,koi se opciite za plakanje
+train,FAQ05,Колку дена трае испораката
+train,FAQ05,За колку време би го добил производот
+train,FAQ05,Колкав е периодот на чекање
+train,FAQ05,Кога можам да го очекувам мебелот
+train,FAQ05,По колку дена го носите креветот
+train,FAQ05,Од што зависи времето на испорака
+train,FAQ05,kolku dena se ceka mebelot
+train,FAQ05,za kolku vreme stignuva porackata
+train,FAQ06,Дали мебелот е во кутии
+train,FAQ06,Што има во пакетот со мебел
+train,FAQ06,Дали завртките се во пакувањето
+train,FAQ06,Дали ги добивам деловите и упатството
+train,FAQ06,Во каква амбалажа доаѓа производот
+train,FAQ06,Ги праќате ли потребните шрафови
+train,FAQ06,dali ima srafovi vo kutijata
+train,FAQ06,kako e zapakuvan plakarot
+train,FAQ07,Можам сам да го составам плакарот
+train,FAQ07,Дали е можно сам да го склопувам дома
+train,FAQ07,Сакам сам да го монтирам мебелот
+train,FAQ07,Ми треба упатство за самостојно составување
+train,FAQ07,Дали има слики за сам да го составам
+train,FAQ07,Може ли да го составам без мајстор
+train,FAQ07,mozam sam da ja sklopam komodata
+train,FAQ07,dali mozam sam da montiram
+train,FAQ08,Имате ли мајстор за составување
+train,FAQ08,Можете да испратите монтер
+train,FAQ08,Дали вашата екипа го составува мебелот
+train,FAQ08,Сакам ваша услуга за монтажа
+train,FAQ08,Колку се доплаќа за мајстор
+train,FAQ08,Можете вие да ми го монтирате плакарот
+train,FAQ08,imate li montazeri
+train,FAQ08,kolku pari e uslugata za sklapanje
+train,FAQ09,Сакам тапациран кревет во сива боја
+train,FAQ09,Може ли да ја сменам бојата на штофот за кревет
+train,FAQ09,Дали другата нијанса чини повеќе за креветот
+train,FAQ09,Која боја можам да изберам за тапацирот
+train,FAQ09,Иста ли е цената за розов и син кревет
+train,FAQ09,Се доплаќа ли за друга боја на тапациран кревет
+train,FAQ09,moze tapaciran krevet vo bez boja
+train,FAQ09,dali druga boja na krevet e poskapa
+train,FAQ10,Дали добивам и душек со креветот
+train,FAQ10,Треба ли одделно да купам душек
+train,FAQ10,Душекот се нарачува одделно или со креветот
+train,FAQ10,Има ли душек во понудената цена
+train,FAQ10,Дали плаќам дополнително за душек
+train,FAQ10,Цената на креветот вклучува ли душек
+train,FAQ10,dali dusekot odi zaedno so krevetot
+train,FAQ10,treba poseben dusek za krevetot
+validation,FAQ01,Како да направам купување преку порака
+validation,FAQ01,koi licni podatoci gi barate za poracka
+validation,FAQ02,Носите ли до Прилеп
+validation,FAQ02,do koi gradovi odi vasiot transport
+validation,FAQ03,Наплаќате ли превоз до адреса
+validation,FAQ03,kolkav e trosokot za dostava
+validation,FAQ04,Може со кеш на доставувачот
+validation,FAQ04,dali se plakja elektronski
+validation,FAQ05,Колкав рок има за пристигнување
+validation,FAQ05,koga mozam da go ocekuvam krevetot
+validation,FAQ06,Доаѓа ли со завртки и упатства
+validation,FAQ06,sto sodrzi pakuvanjeto
+validation,FAQ07,Може ли сам да ја составам масата
+validation,FAQ07,ima li vodic za samostojna montaza
+validation,FAQ08,Дали имате екипа за монтирање
+validation,FAQ08,moze vasiot majstor da go sklopi
+validation,FAQ09,За кревет во друга боја има ли доплата
+validation,FAQ09,sakam poinakva nijansa na tapaciraniot krevet
+validation,FAQ10,Душекот е дел од сумата за креветот
+validation,FAQ10,moze da kupam dusek oddelno
+validation,UNKNOWN,
+validation,UNKNOWN,Здраво
+validation,UNKNOWN,Колку е часот
+validation,UNKNOWN,Каде ми е нарачката број 25
+validation,UNKNOWN,Може достава во Германија
+validation,UNKNOWN,Дали има гаранција
+test,FAQ01,Кои детали да ви ги пратам за да го купам креветот
+test,FAQ01,"sakam poracka, kako da pocnam"
+test,FAQ01,Како се порачува од вашата продавница
+test,FAQ02,Доставувате до Велес или само во Скопје
+test,FAQ02,nosite mebel do kavadarci
+test,FAQ02,Може вашиот превоз да донесе мебел во Гостивар
+test,FAQ03,Дали има дополнителна наплата за носење до дома
+test,FAQ03,kolku pari za prevoz na komoda
+test,FAQ03,Доставата бесплатна ли е и за кревет
+test,FAQ04,Парите може да ги дадам кога ќе го примам мебелот
+test,FAQ04,primаte li karticka za plakanje vo prodavnica
+test,FAQ04,Кои се можностите да платам за производот
+test,FAQ05,Кога отприлика би го добил плакарот
+test,FAQ05,kolku vreme treba da pristigne komodata
+test,FAQ05,Колкав е рокот за достава на нарачан кревет
+test,FAQ06,Има ли во кутијата сите шрафови што требаат
+test,FAQ06,vo sto e spakuvan krevetot
+test,FAQ06,Дали пакувањето содржи и упатство
+test,FAQ07,Би можел ли сам да си го составам креветот
+test,FAQ07,"sam sakam da go sklopam biroto, moze"
+test,FAQ07,Составувањето можам ли да го направам самостојно
+test,FAQ08,Може да ми пратите човек за монтажа
+test,FAQ08,vasi lugje mozat li da go sostavat
+test,FAQ08,За склопување од ваш мајстор се плаќа ли
+test,FAQ09,Тапацираниот кревет би го сакала во друга нијанса
+test,FAQ09,dali za sin tapaciran krevet ke platam povekje
+test,FAQ09,За друга боја на тапацирот цената иста ли е
+test,FAQ10,Во оваа сума за кревет има и душек или се доплаќа
+test,FAQ10,dusek dali treba dopolnitelno da naracam
+test,FAQ10,Може душек да се купи посебно од кревет
+test,UNKNOWN,цена
+test,UNKNOWN,Кога
+test,UNKNOWN,Каде е мојата нарачка 984
+test,UNKNOWN,Може ли да платам во 12 рати
+test,UNKNOWN,Доставувате ли во Србија
+test,UNKNOWN,Дали плакарот има пет години гаранција
+test,UNKNOWN,Какво ќе биде времето во сабота
+test,UNKNOWN,Сакам да го откажам купувањето
+test,UNKNOWN,Дали имате син плакар на залиха
+test,UNKNOWN,Колку е доставата и дали нудите монтажа

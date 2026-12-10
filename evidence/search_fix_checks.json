@@ -1,0 +1,62 @@
+[
+  {
+    "case": "плакар еда",
+    "passed": true
+  },
+  {
+    "case": "plakar eda",
+    "passed": true
+  },
+  {
+    "case": "плакар еда 200",
+    "passed": true
+  },
+  {
+    "case": "Eda + white follow-up",
+    "passed": true
+  },
+  {
+    "case": "кревети до 8000 денари",
+    "passed": true
+  },
+  {
+    "case": "beds up to 8000 denars",
+    "passed": true
+  },
+  {
+    "case": "Drawers only when requested",
+    "passed": true
+  },
+  {
+    "case": "Unknown model gives no matches",
+    "passed": true
+  },
+  {
+    "case": "Wardrobes exclude shelves",
+    "passed": true
+  },
+  {
+    "case": "Width follow-up",
+    "passed": true
+  },
+  {
+    "case": "Negative budget rejected",
+    "passed": true
+  },
+  {
+    "case": "Zero budget no matches",
+    "passed": true
+  },
+  {
+    "case": "Starting price explained",
+    "passed": true
+  },
+  {
+    "case": "Size plus budget excludes unverified variant prices",
+    "passed": true
+  },
+  {
+    "case": "Order tracking remains unsupported",
+    "passed": true
+  }
+]
