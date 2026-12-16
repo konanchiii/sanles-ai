@@ -1,7 +1,7 @@
 # Sanles simple local showroom
 
 ## Start on Mac
-Open this folder in VS Code. In Terminal run:
+In Terminal run:
 
 ```bash
 python3 -m venv .venv
@@ -10,7 +10,8 @@ python3 -m pip install -r requirements.txt
 python3 app.py
 ```
 
-Open http://127.0.0.1:8000 . Stop with Control+C. On later runs activate the environment and run `python3 app.py`. The first start trains the FAQ model automatically. No API key or paid AI subscription is needed.
+Open http://127.0.0.1:8000 
+On later runs activate the environment and run `python3 app.py`. The first start trains the FAQ model automatically. No API key is needed.
 
 ## Five application files
 - app.py: starts the local server and connects the page to the chatbot.
@@ -40,17 +41,5 @@ python3 evaluate.py
 
 The checked results were 21/40 for rules and 28/40 for the model. The model answered more known questions correctly, but rejected only 4/10 unknown questions versus 9/10 for rules. These are component results, not the accuracy of the whole shopping assistant. This small AI-assisted dataset is not independent real-customer validation. Raw results are saved under evidence/.
 
-## Demonstration
-1. Open the chat and type: Плакари до 8000 денари
-2. Follow up: само бел
-3. Follow up: до 100 см
-4. Select Прашај за овој on a product, then type Цена.
-5. Ask Колку чини доставата?
-6. Ask Каде е мојата нарачка? to show the limitation and contact option.
-
 ## Scope and privacy
-Local student prototype, not deployed on sanles.mk. No orders, payments, cart writes, Meta integration or image analysis. Contact opens a contact option; it does not send chat history. Conversation state stays in the open browser tab. No customer dataset is included. Do not enter personal order details. A production installation needs the website company's cooperation and a production hosting/security setup; the included Python server is for local demonstration.
-
-
-## Verification limits
-Training and held-out comparison ran successfully in the development environment. Automated HTTP and workflow checks are supplied separately. The visual interface still needs a browser check on your Mac before presenting.
+Local student prototype, not deployed on sanles.mk. No orders, payments, cart writes, Meta integration or image analysis. Contact opens a contact option; it does not send chat history. Conversation state stays in the open browser tab. No customer dataset is included. 
