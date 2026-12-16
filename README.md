@@ -1,4 +1,4 @@
-# Sanles — simple local showroom
+# Sanles simple local showroom
 
 ## Start on Mac
 Open this folder in VS Code. In Terminal run:
